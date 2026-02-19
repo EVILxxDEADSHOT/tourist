@@ -1,0 +1,293 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Luxury Hotel Color Palette - Gold, Charcoal, Cream */
+    --background: 36 20% 97%;
+    --foreground: 20 10% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 20 10% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 10% 10%;
+
+    /* Rich Gold */
+    --primary: 42 72% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Warm Cream */
+    --secondary: 36 30% 93%;
+    --secondary-foreground: 20 10% 15%;
+
+    --muted: 36 20% 92%;
+    --muted-foreground: 20 8% 45%;
+
+    --accent: 42 72% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 36 20% 85%;
+    --input: 36 20% 85%;
+    --ring: 42 72% 50%;
+
+    --radius: 0.375rem;
+
+    /* Custom luxury tokens */
+    --gold: 42 72% 50%;
+    --gold-light: 42 80% 70%;
+    --gold-dark: 38 65% 35%;
+    --charcoal: 210 15% 12%;
+    --charcoal-light: 210 12% 20%;
+    --cream: 36 40% 97%;
+    --cream-dark: 36 25% 91%;
+
+    --gradient-gold: linear-gradient(135deg, hsl(42, 72%, 50%), hsl(38, 65%, 38%));
+    --gradient-dark: linear-gradient(135deg, hsl(210, 15%, 12%), hsl(210, 12%, 22%));
+    --gradient-hero: linear-gradient(to bottom, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0.6) 100%);
+
+    --shadow-gold: 0 4px 24px -4px hsl(42 72% 50% / 0.35);
+    --shadow-luxury: 0 20px 60px -15px rgba(0,0,0,0.18);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer components {
+  /* Gold divider ornament */
+  .ornament {
+    @apply flex items-center gap-4 my-4;
+  }
+
+  .ornament::before,
+  .ornament::after {
+    content: '';
+    @apply flex-1 h-px bg-gradient-to-r from-transparent via-[hsl(var(--gold))] to-transparent opacity-50;
+  }
+
+  /* Luxury section spacing */
+  .section-luxury {
+    @apply py-20 px-4;
+  }
+
+  /* Gold button */
+  .btn-gold {
+    @apply inline-flex items-center gap-2 px-7 py-3 rounded-sm font-medium tracking-wider text-sm transition-all duration-300;
+    background: var(--gradient-gold);
+    color: hsl(var(--primary-foreground));
+    box-shadow: var(--shadow-gold);
+  }
+
+  .btn-gold:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 32px -4px hsl(42 72% 50% / 0.5);
+  }
+
+  /* Outline gold button */
+  .btn-outline-gold {
+    @apply inline-flex items-center gap-2 px-7 py-3 rounded-sm font-medium tracking-wider text-sm transition-all duration-300 border;
+    border-color: hsl(var(--gold));
+    color: hsl(var(--gold));
+    background: transparent;
+  }
+
+  .btn-outline-gold:hover {
+    background: hsl(var(--gold) / 0.1);
+  }
+
+  /* Card luxury */
+  .card-luxury {
+    @apply bg-white rounded-lg overflow-hidden;
+    box-shadow: var(--shadow-luxury);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .card-luxury:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 30px 80px -20px rgba(0,0,0,0.22);
+  }
+
+  /* Section label */
+  .section-label {
+    @apply text-xs font-semibold tracking-[0.3em] uppercase;
+    color: hsl(var(--gold));
+    font-family: 'Inter', sans-serif;
+  }
+
+  /* Dark section */
+  .section-dark {
+    background: hsl(var(--charcoal));
+    color: hsl(var(--cream));
+  }
+
+  /* Gold text */
+  .text-gold {
+    color: hsl(var(--gold));
+  }
+
+  /* Gold bg */
+  .bg-gold {
+    background: hsl(var(--gold));
+  }
+
+  /* Fade in animation */
+  .fade-in-up {
+    animation: fadeInUp 0.7s ease-out both;
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-delay-100 { animation-delay: 0.1s; }
+  .animate-delay-200 { animation-delay: 0.2s; }
+  .animate-delay-300 { animation-delay: 0.3s; }
+  .animate-delay-400 { animation-delay: 0.4s; }
+  .animate-delay-500 { animation-delay: 0.5s; }
+
+  /* Luxury heading */
+  .heading-luxury {
+    @apply text-4xl md:text-5xl font-normal leading-tight;
+    font-family: 'Playfair Display', serif;
+    color: hsl(var(--charcoal));
+  }
+
+  .heading-luxury-light {
+    @apply text-4xl md:text-5xl font-normal leading-tight;
+    font-family: 'Playfair Display', serif;
+    color: hsl(var(--cream));
+  }
+
+  /* Star rating */
+  .star-gold {
+    color: hsl(var(--gold));
+  }
+
+  /* Nav link */
+  .nav-link {
+    @apply relative text-sm tracking-wider uppercase font-medium transition-colors duration-200;
+  }
+
+  .nav-link::after {
+    content: '';
+    @apply absolute bottom-0 left-0 w-0 h-px transition-all duration-300;
+    background: hsl(var(--gold));
+  }
+
+  .nav-link:hover::after,
+  .nav-link.active::after {
+    @apply w-full;
+  }
+
+  /* Floating WhatsApp */
+  .whatsapp-float {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    z-index: 999;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #25D366;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 24px rgba(37, 211, 102, 0.45);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+  }
+
+  .whatsapp-float:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 32px rgba(37, 211, 102, 0.6);
+  }
+
+  /* Gallery image hover */
+  .gallery-item {
+    @apply overflow-hidden rounded-lg cursor-pointer;
+  }
+
+  .gallery-item img {
+    @apply w-full h-full object-cover transition-transform duration-500;
+  }
+
+  .gallery-item:hover img {
+    transform: scale(1.06);
+  }
+
+  /* Amenity card */
+  .amenity-card {
+    @apply flex flex-col items-center text-center p-8 rounded-lg transition-all duration-300;
+    background: hsl(var(--cream));
+  }
+
+  .amenity-card:hover {
+    background: hsl(var(--gold) / 0.08);
+    transform: translateY(-4px);
+  }
+
+  /* Review card */
+  .review-card {
+    @apply p-8 rounded-lg bg-white;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.06);
+    border-left: 3px solid hsl(var(--gold));
+  }
+
+  /* Luxury input */
+  .input-luxury {
+    @apply w-full px-4 py-3 rounded-sm border bg-white outline-none transition-all duration-200 text-sm;
+    border-color: hsl(var(--border));
+    font-family: 'Inter', sans-serif;
+  }
+
+  .input-luxury:focus {
+    border-color: hsl(var(--gold));
+    box-shadow: 0 0 0 3px hsl(var(--gold) / 0.15);
+  }
+
+  /* Room badge */
+  .room-badge {
+    @apply text-xs font-semibold px-3 py-1 rounded-full tracking-wider uppercase;
+    background: hsl(var(--gold));
+    color: white;
+  }
+}
