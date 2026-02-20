@@ -9,7 +9,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="lg:col-span-2">
             <h3 className="font-serif text-2xl text-cream mb-2">SP Tourist Home</h3>
-            <p className="text-xs tracking-[0.3em] uppercase text-gold mb-4">Lodge · Ambegaon · Pune</p>
+            <p className="text-xs tracking-[0.3em] uppercase text-gold mb-4">Lodge · Manchar · Pune</p>
             <p className="text-cream/70 text-sm leading-relaxed mb-6 max-w-xs">
               A premium family lodge nestled in the heart of the Western Ghats, offering warm hospitality and unforgettable experiences near Bhimashankar.
             </p>
@@ -87,7 +87,7 @@ export default function Footer() {
             © {new Date().getFullYear()} SP Tourist Home Lodge. All rights reserved.
           </p>
           <p className="text-cream/40 text-xs">
-            Ambegaon, Pune, Maharashtra, India
+            Manchar, Pune, Maharashtra, India
           </p>
         </div>
       </div>

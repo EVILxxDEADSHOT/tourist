@@ -1,14 +1,14 @@
 import bhimashankarImg from "@/assets/bhimashankar.jpg";
 import mountainImg from "@/assets/mountain-view.jpg";
-import waterfallImg from "@/assets/waterfall.jpg";
+import waterfallImg from "@/assets/ozar.png";
 import shivneriImg from "@/assets/shivneri-fort.jpg";
 import { MapPin, Clock, Star } from "lucide-react";
 
 const attractions = [
   {
     name: "Bhimashankar Temple",
-    distance: "12 km",
-    duration: "~30 min drive",
+    distance: "54 km",
+    duration: "~1.2 hour drive",
     type: "Religious & Heritage",
     rating: 5,
     img: bhimashankarImg,
@@ -17,8 +17,8 @@ const attractions = [
   },
   {
     name: "Bhimashankar Wildlife Sanctuary",
-    distance: "10 km",
-    duration: "~25 min drive",
+    distance: "100 km",
+    duration: "~3.2 hour drive",
     type: "Nature & Wildlife",
     rating: 5,
     img: mountainImg,
@@ -26,14 +26,14 @@ const attractions = [
     highlights: ["Indian Giant Squirrel", "Birdwatching", "Nature Trails", "Monsoon Greenery"],
   },
   {
-    name: "Kundalika River & Waterfalls",
-    distance: "15 km",
+    name: "Ozar Ganpati Temple",
+    distance: "30 km",
     duration: "~40 min drive",
-    type: "Nature & Adventure",
-    rating: 4,
+    type: "Religious",
+    rating: 5,
     img: waterfallImg,
-    desc: "The pristine Kundalika River originates near Bhimashankar, flowing through dense forests and creating beautiful waterfalls along the way. A perfect spot for picnics, photography, and enjoying the raw beauty of the Western Ghats.",
-    highlights: ["Scenic Waterfalls", "Riverside Picnics", "Photography", "Trekking"],
+    desc: "A revered temple dedicated to Lord Ganesha, located in the quaint town of Ozar. Known for its spiritual significance and vibrant festivals, especially during Ganesh Chaturthi. A must-visit for devotees and those interested in local culture.",
+    highlights: ["Sacred Ganesha Idol", "Devotional Atmosphere", "Photography", "Local Cuisine"],
   },
   {
     name: "Shivneri Fort",

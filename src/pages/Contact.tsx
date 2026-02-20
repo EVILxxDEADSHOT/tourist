@@ -117,8 +117,7 @@ export default function Contact() {
                 <p className="font-semibold text-charcoal text-sm mb-3">How to Reach Us</p>
                 <ul className="text-sm text-muted-foreground space-y-2">
                   <li><span className="text-gold font-medium">From Pune:</span> ~80 km via Manchar Road (approx. 2.5 hrs)</li>
-                  <li><span className="text-gold font-medium">From Mumbai:</span> ~130 km via Pune-Nashik Highway (approx. 4 hrs)</li>
-                  <li><span className="text-gold font-medium">Nearest Town:</span> Manchar — 15 km</li>
+                  <li><span className="text-gold font-medium">From Mumbai:</span> ~192 km via Pune-Nashik Highway (approx. 4 hrs)</li>
                   <li><span className="text-gold font-medium">Nearest Railway:</span> Pune Junction — 70 km</li>
                 </ul>
               </div>
@@ -154,10 +153,10 @@ export default function Contact() {
                 </p>
                 <div className="grid grid-cols-2 gap-4">
                   {[
-                    { label: "Bhimashankar Temple", value: "12 km" },
-                    { label: "Wildlife Sanctuary", value: "10 km" },
-                    { label: "Shivneri Fort", value: "35 km" },
-                    { label: "Pune City", value: "~80 km" },
+                    { label: "Bhimashankar Temple", value: "62 km" },
+                    { label: "Wildlife Sanctuary", value: "100 km" },
+                    { label: "Shivneri Fort", value: "34 km" },
+                    { label: "Pune City", value: "~70 km" },
                   ].map((item) => (
                     <div key={item.label}>
                       <p className="text-cream/50 text-xs">{item.label}</p>

@@ -51,7 +51,7 @@ export default function Navbar() {
                 scrolled || !isHome ? "text-gold" : "text-gold-light"
               }`}
             >
-              Lodge · Ambegaon · Pune
+              Lodge · Manchar · Pune
             </span>
           </Link>
 

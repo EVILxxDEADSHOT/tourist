@@ -1,9 +1,9 @@
 import { useState } from "react";
-import heroImg from "@/assets/hero-hotel.jpg";
+import heroImg from "@/assets/DJI_0339.JPG.jpeg";
 import standardRoomImg from "@/assets/standard-room.jpg";
 import deluxeRoomImg from "@/assets/deluxe-room.jpg";
-import lobbyImg from "@/assets/hotel-lobby.jpg";
-import diningImg from "@/assets/hotel-dining.jpg";
+import lobbyImg from "@/assets/IMG_9281.JPG.jpeg";
+import diningImg from "@/assets/DJI_0355.JPG.jpeg";
 import gardenImg from "@/assets/hotel-garden.jpg";
 import bhimashankarImg from "@/assets/bhimashankar.jpg";
 import mountainImg from "@/assets/mountain-view.jpg";
